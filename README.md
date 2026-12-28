@@ -1,25 +1,28 @@
 # Hi, I'm Enrico 👋🏾
 
-I’m a web developer with 10+ years of experience building and maintaining large, content-heavy platforms—primarily in government and regulated environments.
+I'm a software and systems developer focused on building practical applications, improving organizational workflows, and integrating digital systems.
 
-I focus on practical frontend tools with clean architecture, strong accessibility, and deliberate input validation. Many of my projects originate from real workflow bottlenecks I encountered while supporting non-technical teams.
+My approach combines 15 years of professional experience at the USDA Forest Service with independent software development. I develop solutions that reduce manual work, improve access to information, and support organizational decisions.
 
 ## What I work on
-- Frontend-focused tools that reduce manual effort and formatting errors
-- Modular, maintainable JavaScript (HTML, CSS, JS)
-- Accessibility-first UI patterns (WCAG / Section 508)
-- Client-side validation and least-privilege design decisions
+- Custom application development
+- Workflow and process automation
+- Data and document processing
+- Application and systems integration
+- Digital systems modernization
 
 ## Featured project
-**Excel-to-HTML Converter**  
-A client-side tool that converts Excel spreadsheets into clean, copyable HTML tables with selectable formatting (unstyled, Tailwind, USWDS).  
-Designed to help non-technical users publish accessible, CMS-compatible tables without manual markup.
+### [Excel-to-HTML Converter](https://github.com/evperkinsjr/excel-to-html-converter)
 
-→ https://github.com/evperkinsjr/excel-to-html-converter
+A browser-based utility that transforms Excel spreadsheets into configurable HTML tables, reducing manual formatting and simplifying spreadsheet publishing workflows.
+
+[GitHub repository](https://github.com/evperkinsjr/excel-to-html-converter) | [Live application](https://evperkinsjr.github.io/excel-to-html-converter/)
 
 ## Background
-Previously, I managed and modernized multi-site web platforms at the USDA Forest Service, where I also built internal tools to streamline publishing and reporting workflows. I now build and refine similar tools independently, with a focus on clarity, safety, and maintainability.
+At the USDA Forest Service, I developed internal applications, created reusable web development resources, contributed to digital systems modernization, and used data analysis to inform organizational decisions.
 
-📍 Pineville, NC  
-🌐 https://enricoperkins.com  
-💼 https://www.linkedin.com/in/enricoperkinsjr/
+My independent development work includes automated assessment and reporting systems, data extraction tools, and applications integrating APIs, databases, and background processing.
+
+## Connect
+- [Portfolio](https://enricoperkins.com)
+- [LinkedIn](https://www.linkedin.com/in/enricoperkinsjr/)
